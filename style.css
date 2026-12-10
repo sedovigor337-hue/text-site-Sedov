@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  max-width: 75ch;
+  margin: 0 auto;
+  padding: 20px;
+  color: #222222;
+  background-color: #f4f6f8;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  margin-bottom: 20px;
+}
+th, td {
+  border: 1px solid #cbd5e0;
+  padding: 8px 12px;
+  text-align: left;
+}
+th {
+  background-color: #e2e8f0;
+}
